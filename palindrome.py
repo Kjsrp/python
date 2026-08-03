@@ -12,7 +12,8 @@ else:
     print("The string is not a palindrome.")    
 
 
-    
+
+print("This code checks if the input string is a palindrome or not.")
 
 
-
+#swaroop brach has changed the code
